@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please report vulnerabilities through
-[GitHub private vulnerability reporting](https://github.com/kornsour/ops-triage-agent/security/advisories/new).
+[GitHub private vulnerability reporting](https://github.com/lurking-walrus/ops-triage-agent/security/advisories/new).
 Do not open a public issue for a suspected vulnerability. Include the affected
 commit, reproduction steps, impact, and any suggested mitigation.
 

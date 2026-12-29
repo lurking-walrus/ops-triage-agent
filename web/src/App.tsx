@@ -110,11 +110,11 @@ export default function App() {
           <strong>Demo mode</strong> — running against an in-browser mock (fixtures
           from the real backend), so this is fully clickable with no server. Source:{" "}
           <a
-            href="https://github.com/kornsour/ops-triage-agent"
+            href="https://github.com/lurking-walrus/ops-triage-agent"
             target="_blank"
             rel="noreferrer"
           >
-            github.com/kornsour/ops-triage-agent
+            github.com/lurking-walrus/ops-triage-agent
           </a>
         </div>
       )}
